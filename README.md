@@ -51,9 +51,9 @@ Funciones y metodos de la biblioteca estandar (API de Python):
 - list.append(x): Agrega cada jugada registrada como una sublista dentro de la matriz base_de_datos en memoria.
   Referencia API: https://docs.python.org/3/tutorial/datastructures.html#more-on-lists
 
-Pseudocodigo final:
-Entrada
+PSEUDOCODIGO FINAL:
 
+Entrada
 Equipo rival: Texto
 Down o numero de oportunidad: Numero entero (1, 2, 3 o 4)
 Yardas por avanzar: Numero entero
@@ -129,7 +129,6 @@ Proceso
 21. Fin
 
 Salida
-
 Porcentaje_Pase: Numero decimal
 Porcentaje_Carrera: Numero decimal
 Sugerencia: Texto
