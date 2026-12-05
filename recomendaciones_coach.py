@@ -17,7 +17,7 @@ def obtener_nombre_equipo(siglas):
 
 
 def sugerir_defensiva(porcentaje_pase, porcentaje_carrera, down, yardas_rango):
-    """Regresa la llamada defensiva segun situacion, yardaje y las tendencias."""
+    """Regresa la llamada defensiva segun situacion y las tendencias."""
     if down == 3 and yardas_rango == 3:
         return (
             "Situación obvia de pase (3rd & Long): Mandar paquete Dime "
