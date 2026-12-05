@@ -107,6 +107,7 @@ Fin
 1. **Usar el equipo GB para pruebas:** Recomiendo consultar directamente con las siglas `GB` (Green Bay Packers), ya que es el unico equipo que ya cuenta con jugadas preestablecidas en todas las opciones y combinaciones del sistema, y asi no se vuelve tedioso crear para ver el funcionamiento. Los demas equipos (`KC`, `SF`, `DAL`, `BAL`, `PHI`) no tienen historial precargado, por lo que para analizarlos primero deberas registrar sus jugadas manualmente.
 2. **Captura numerica estricta:** En las opciones de menu, formacion (`1` a `4`), down (`1` a `4`), yardas por conseguir y tipo de jugada (`1` o `2`), ingresa unicamente numeros enteros. Si escribes letras o simbolos en esos campos, el programa se detendra por error de conversion.
 3. **No modificar manualmente el archivo de datos:** El archivo `Jugadas_Preseleccionadas.txt` guarda cada jugada en una linea con 5 valores separados por comas (`Equipo,Formacion,Down,Yardas,Tipo`).
+4. **SIEMPRE**: utilizar los numeros que esta pidiendo, si se ingresa un numero o letra diferente automaticamente marcara error. Recuerda que va por rangos, asegurarse de ver el rango bien antes de ingresar.
 
 ## Funciones del programa
 
