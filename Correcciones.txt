@@ -1,0 +1,5 @@
+Este txt lo cree para recordar las aclaraciones que tuve con el profesor en clase.
+- Ya hablamos de el gran cambio del avance 9, donde, siguiendo el mismo enfoque, trate de mejorar el proyecto, 
+  y esto hizo un commit muy grande en el que borre y puse un archivo completamente nuevo. Hablamos que iba a quitarme 1 punto 
+  en la entrega final en el apartado de Commits, y no iba a tener repercusión más allá. Pero me pidio que creara esta carpeta 
+  para tener el antecedente, y recordarle la situación por cualquier cosa. Muchas gracias.
