@@ -1,4 +1,3 @@
-Python
 EQUIPOS = [
     ["GB", "Green Bay Packers"],
     ["KC", "Kansas City Chiefs"],
@@ -7,13 +6,16 @@ EQUIPOS = [
     ["BAL", "Baltimore Ravens"],
     ["PHI", "Philadelphia Eagles"],
 ]
+
+
 def obtener_nombre_equipo(siglas):
     """Te da el nombre del equipo a partir de sus siglas."""
     for equipo in EQUIPOS:
         if equipo[0] == siglas:
             return equipo[1]
     return siglas
-    
+
+
 def sugerir_defensiva(porcentaje_pase, porcentaje_carrera, down, yardas_rango):
     """Regresa la llamada defensiva segun situacion, yardaje y las tendencias."""
     if down == 3 and yardas_rango == 3:
